@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>vv65bet.fun — Apostas & Promoções</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f16;
+      --card:#0f1720;
+      --muted:#9aa4b2;
+      --accent:#28a745; /* verde aposta */
+      --accent2:#ff6b00; /* laranja promo */
+    }
+    body{background:var(--bg); color:#e6eef6; font-family:Inter, system-ui, Arial; -webkit-font-smoothing:antialiased;}
+    .navbar{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);}
+    .brand{font-weight:700; letter-spacing:1px}
+    .hero{padding:36px 0}
+    .promo{background:linear-gradient(90deg, rgba(40,167,69,0.08), rgba(255,107,0,0.06)); border-radius:10px; padding:14px}
+    .card-dark{background:var(--card); border:1px solid rgba(255,255,255,0.03)}
+    .btn-primary{background:var(--accent); border:0}
+    .btn-ghost{background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted)}
+    table.table thead th{color:var(--muted); font-weight:600; font-size:13px}
+    table.table tbody td{vertical-align:middle}
+    .odds-badge{background:rgba(255,255,255,0.03); padding:6px 10px; border-radius:6px}
+    footer{padding:28px 0; color:var(--muted)}
+    .small-note{font-size:13px; color:var(--muted)}
+    img.logo{height:34px}
+    @media(max-width:767px){
+      .hero {text-align:center}
+      .hero img{max-width:80%; margin:auto}
+    }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand brand" href="#"><img src="logo.svg" alt="logo" class="logo"> vv65bet.fun</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#mercados">Mercados</a></li>
+          <li class="nav-item"><a class="nav-link" href="#promo">Promoções</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Suporte</a></li>
+          <li class="nav-item ms-2"><a class="btn btn-outline-light btn-sm" href="#login">Entrar</a></li>
+          <li class="nav-item ms-2"><a class="btn btn-primary btn-sm" href="#cadastro">Cadastre-se</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1 class="display-6">Apostas rápidas, bônus diários</h1>
+          <p class="small-note">Odds competitivas · Cashout · Cassino · Apostas ao vivo — tudo em uma plataforma simples.</p>
+
+          <div class="d-flex gap-2 mt-3">
+            <a class="btn btn-primary" href="#cadastro">Criar conta</a>
+            <a class="btn btn-ghost" href="#mercados">Ver mercados</a>
+          </div>
+
+          <div class="promo mt-4 card-dark promo">
+            <strong>Promoção:</strong> Bônus de boas-vindas até R$100 + rodadas grátis. <span class="small-note ms-2">Código: BEMVINDO</span>
+          </div>
+        </div>
+        <div class="col-lg-6 text-end">
+          <img src="https://placehold.co/560x320?text=Banner+Esportivo" alt="banner" class="img-fluid rounded">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- LOGIN / QUICK PANEL -->
+  <section class="py-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="p-3 card-dark rounded">
+            <h6>Login rápido</h6>
+            <form>
+              <input class="form-control mb-2 bg-transparent text-light" placeholder="Usuário / E-mail">
+              <input class="form-control mb-2 bg-transparent text-light" placeholder="Senha" type="password">
+              <div class="d-flex gap-2">
+                <button class="btn btn-primary btn-sm">Entrar</button>
+                <a class="btn btn-ghost btn-sm" href="#recuperar">Esqueci</a>
+              </div>
+            </form>
+            <p class="small-note mt-3">Ainda não tem conta? <a href="#cadastro">Cadastre-se</a></p>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="p-3 card-dark rounded">
+            <h6>Próximos eventos populares</h6>
+            <div class="table-responsive">
+              <table class="table table-borderless text-light mb-0">
+                <thead>
+                  <tr><th>Evento</th><th>Horário</th><th>Mercado</th><th>Odds</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Flamengo vs Palmeiras</td>
+                    <td class="small-note">21:00</td>
+                    <td>1X2</td>
+                    <td><span class="odds-badge">1.85 • 3.40 • 4.20</span></td>
+                  </tr>
+                  <tr>
+                    <td>Real Madrid vs Barcelona</td>
+                    <td class="small-note">16:30</td>
+                    <td>Ambas marcam</td>
+                    <td><span class="odds-badge">Sim 1.60 • Não 2.10</span></td>
+                  </tr>
+                  <tr>
+                    <td>Manchester Utd vs Chelsea</td>
+                    <td class="small-note">18:45</td>
+                    <td>Gols (+2.5)</td>
+                    <td><span class="odds-badge">Over 1.75 • Under 2.05</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small-note mt-2">* As odds acima são exemplos — não representam cotações reais.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO / FEATURES -->
+  <section id="promo" class="py-4 bg-white-10">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="p-3 card-dark rounded text-center">
+            <h5>Bônus Diário</h5><p class="small-note">Recarregue e ganhe até 5% extra.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 card-dark rounded text-center">
+            <h5>Cashout</h5><p class="small-note">Feche suas apostas quando quiser.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3 card-dark rounded text-center">
+            <h5>Suporte 24/7</h5><p class="small-note">Atendimento via chat e e-mail.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / FOOTER -->
+  <section id="cadastro" class="py-5">
+    <div class="container text-center">
+      <h3>Pronto para começar?</h3>
+      <p class="small-note">Crie sua conta em 30 segundos e receba o bônus de boas-vindas.</p>
+      <a class="btn btn-primary btn-lg" href="#cadastro-form">Cadastrar agora</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <small>© vv65bet.fun — Operadora fictícia. Jogue com responsabilidade.</small>
+        <div class="small-note">Proibido para menores de 18 anos.</div>
+      </div>
+      <div class="small-note">Termos • Privacidade • Suporte</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
